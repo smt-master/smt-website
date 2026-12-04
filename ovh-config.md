@@ -1,3 +1,6 @@
+
+noms de domaine/smt-master.fr/Zone DNS
+
 ## Removed
 
 www
@@ -14,4 +17,14 @@ Par défaut
 @
 AAAA
 2001:41d0:301::29
+Par défaut
+
+www
+AAAA
+2001:41d0:301::29
+Par défaut
+
+www
+TXT
+"3|welcome"
 Par défaut
